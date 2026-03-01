@@ -352,6 +352,7 @@ I have also decided to give something back to the community that has been so ent
 
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory/blob/main/CLAUDE.md) by [basicmachines-co](https://github.com/basicmachines-co) - Presents an innovative AI-human collaboration framework with Model Context Protocol for bidirectional LLM-markdown communication and flexible knowledge structure for complex projects.
 - [claude-code-mcp-enhanced](https://github.com/grahama1970/claude-code-mcp-enhanced/blob/main/CLAUDE.md) by [grahama1970](https://github.com/grahama1970) - Provides detailed and emphatic instructions for Claude to follow as a coding agent, with testing guidance, code examples, and compliance checks.
+- [VARRD](https://github.com/augiemazza/varrd) by [augiemazza](https://github.com/augiemazza) - Quant trading research MCP server. Describe any trading idea in plain English — get validated statistical results with exact trade levels. 8 integrity guardrails enforced at infrastructure level. Autonomous overnight edge discovery. `pip install varrd` for CLI.
 
 <br>
 
